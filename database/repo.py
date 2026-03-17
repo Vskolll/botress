@@ -21,6 +21,7 @@ def _connect() -> sqlite3.Connection:
 
 def init_db() -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     with _connect() as connection:
         connection.executescript(
             """
