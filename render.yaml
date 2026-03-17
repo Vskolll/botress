@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: botress-server
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server.app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+  - type: worker
+    name: botress-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m bot.main
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DATABASE_PATH
+        value: /opt/render/project/src/data/bot.sqlite3
+    disk:
+      name: botress-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1

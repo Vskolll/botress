@@ -1,0 +1,44 @@
+{
+  "accounts": [
+    {
+      "slug": "catalog",
+      "title": "Каталог ID",
+      "description": "Выберите ID для просмотра бланка",
+      "entries": [
+        {
+          "id": "1331313",
+          "name": "Аккаунт 1331313",
+          "telegram_user_id": 7222235476,
+          "pending_transfer_username": "vskoll",
+          "questions": {
+            "can_login_now": "✅",
+            "last_used_at": "13313131",
+            "main_region": "✅",
+            "device_brand_model": "✅",
+            "linked_platforms": [],
+            "linked_email": "✅",
+            "linked_phone": "✅",
+            "old_nicknames": "✅",
+            "favorite_mode_map": "✅",
+            "highest_rank": "✅",
+            "ultimate_royale": "✅",
+            "purchase_history": "✅",
+            "registered_at": "✅",
+            "registration_device": "✅",
+            "registration_method": "",
+            "first_linked_email": "✅",
+            "first_linked_phone": "✅"
+          },
+          "lists": {
+            "emails": [],
+            "phones": [],
+            "nicknames": [],
+            "friends": [],
+            "devices": [],
+            "transactions": []
+          }
+        }
+      ]
+    }
+  ]
+}
